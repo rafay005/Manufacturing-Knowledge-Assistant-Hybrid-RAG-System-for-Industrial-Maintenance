@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>VMC-850 Knowledge Assistant</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar__brand">
+    <span class="topbar__mark">&#9635;</span>
+    <div class="topbar__titles">
+      <h1>Manufacturing Knowledge Assistant</h1>
+      <p>VMC-850 Vertical Machining Center &middot; local hybrid-search RAG</p>
+    </div>
+  </div>
+  <div class="topbar__status" id="statusBadge">
+    <span class="dot dot--pending"></span>
+    <span id="statusText">checking index&hellip;</span>
+  </div>
+</header>
+
+<section class="dashboard" id="dashboard" aria-label="Indexed knowledge sources">
+  <div class="dash-card" data-doctype="manual">
+    <span class="dash-card__label">Maintenance Manual</span>
+    <span class="dash-card__count" id="count-manual">&mdash;</span>
+  </div>
+  <div class="dash-card" data-doctype="repair_history">
+    <span class="dash-card__label">Repair History</span>
+    <span class="dash-card__count" id="count-repair_history">&mdash;</span>
+  </div>
+  <div class="dash-card" data-doctype="log">
+    <span class="dash-card__label">Machine Logs</span>
+    <span class="dash-card__count" id="count-log">&mdash;</span>
+  </div>
+  <div class="dash-card" data-doctype="sensor_alert">
+    <span class="dash-card__label">Sensor Alerts</span>
+    <span class="dash-card__count" id="count-sensor_alert">&mdash;</span>
+  </div>
+  <div class="dash-card" data-doctype="sop">
+    <span class="dash-card__label">Employee SOPs</span>
+    <span class="dash-card__count" id="count-sop">&mdash;</span>
+  </div>
+</section>
+
+<main class="console">
+
+  <form class="query-bar" id="queryForm">
+    <span class="query-bar__prompt">ENGINEER&nbsp;&gt;</span>
+    <input
+      type="text"
+      id="queryInput"
+      autocomplete="off"
+      placeholder="Machine VMC-850-07 stopped. Possible causes?"
+      aria-label="Ask the maintenance assistant a question"
+    />
+    <button type="submit" id="askButton">Run diagnostic</button>
+  </form>
+
+  <div class="example-row" id="exampleRow">
+    <span class="example-row__label">Try:</span>
+    <button type="button" class="chip chip--example">Machine VMC-850-07 stopped. Possible causes?</button>
+    <button type="button" class="chip chip--example">What is the torque spec for the spindle bearing lock nut?</button>
+    <button type="button" class="chip chip--example">Why did the bearing preload fault recur in May 2025?</button>
+  </div>
+
+  <div id="resultsArea"></div>
+
+</main>
+
+<footer class="footer">
+  <span>Runs fully local &middot; FAISS + BM25 hybrid search &middot; reciprocal rank fusion &middot; no paid APIs</span>
+</footer>
+
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

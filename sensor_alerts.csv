@@ -1,0 +1,13 @@
+timestamp,machine_id,sensor,reading_value,unit,threshold,severity,notes
+2024-11-02 08:55:10,VMC-850-07,spindle_temp,79.2,C,85.0,WARNING,Temperature trending up over 20 min window
+2024-11-02 09:03:12,VMC-850-07,spindle_temp,86.4,C,85.0,CRITICAL,Threshold exceeded - triggered SP-104 stop
+2024-11-02 09:04:00,VMC-850-07,coolant_flow,6.1,L/min,10.0,WARNING,Flow below nominal 12 L/min
+2024-12-14 13:58:00,VMC-850-07,bearing_preload,42.0,N,60.0,WARNING,Preload trending below spec range (60-70 N)
+2024-12-14 14:02:09,VMC-850-07,bearing_preload,37.5,N,60.0,CRITICAL,Preload fault - triggered SP-118 stop
+2024-12-14 14:02:09,VMC-850-07,vibration_rms,4.8,mm/s,3.5,CRITICAL,Elevated vibration coincident with bearing fault
+2025-02-03 08:11:00,VMC-850-07,spindle_load,98.0,%,90.0,CRITICAL,Sustained overload - triggered SP-101 stop
+2025-05-19 09:58:00,VMC-850-07,bearing_preload,40.0,N,60.0,WARNING,Preload declining again post-repair
+2025-05-19 10:05:00,VMC-850-07,bearing_preload,35.0,N,60.0,CRITICAL,Preload fault recurrence - triggered SP-118 stop
+2025-05-19 10:05:00,VMC-850-07,coolant_contamination,1,bool,0,CRITICAL,Moisture sensor detected coolant ingress near bearing cavity
+2025-06-30 16:40:00,VMC-850-07,drawbar_tension,340,N,400.0,WARNING,Tension trending down over several days
+2025-06-30 16:44:12,VMC-850-07,drawbar_tension,285,N,400.0,CRITICAL,Below minimum tension - triggered SP-130 stop

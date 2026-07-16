@@ -1,0 +1,19 @@
+timestamp,machine_id,event_type,code,message
+2024-11-02 06:15:03,VMC-850-07,START,,Machine power-on, warm-up cycle initiated
+2024-11-02 06:22:41,VMC-850-07,INFO,,Warm-up cycle complete, spindle at operating temp
+2024-11-02 09:03:12,VMC-850-07,ALARM,SP-104,Spindle overtemp warning triggered
+2024-11-02 09:03:45,VMC-850-07,INFO,,Operator acknowledged alarm SP-104
+2024-11-02 09:10:02,VMC-850-07,STOP,SP-104,Machine stopped by control system - spindle overtemp
+2024-11-02 09:45:00,VMC-850-07,INFO,,Maintenance technician dispatched
+2024-11-02 11:20:00,VMC-850-07,START,,Machine restarted after coolant filter service
+2024-12-14 14:02:09,VMC-850-07,ALARM,SP-118,Bearing preload fault detected during rapid traverse
+2024-12-14 14:02:30,VMC-850-07,STOP,SP-118,Machine stopped - spindle bearing preload fault
+2024-12-14 15:30:00,VMC-850-07,INFO,,Work order WO-4471 opened for spindle inspection
+2025-02-03 08:11:55,VMC-850-07,ALARM,SP-101,Spindle overload during roughing pass on Job 22140
+2025-02-03 08:12:10,VMC-850-07,STOP,SP-101,Machine stopped - spindle overload
+2025-02-03 08:40:00,VMC-850-07,INFO,,Operator reduced feed rate and resumed job
+2025-05-19 10:05:00,VMC-850-07,ALARM,SP-118,Bearing preload fault recurrence
+2025-05-19 10:05:20,VMC-850-07,STOP,SP-118,Machine stopped - spindle bearing preload fault
+2025-05-19 10:10:00,VMC-850-07,INFO,,Escalated to senior technician - repeat fault within 5 months
+2025-06-30 16:44:12,VMC-850-07,ALARM,SP-130,Drawbar tension low warning
+2025-06-30 16:44:40,VMC-850-07,STOP,SP-130,Machine stopped - drawbar tension below threshold
